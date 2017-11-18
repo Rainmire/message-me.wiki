@@ -2,8 +2,6 @@ Welcome to the messenger-clone wiki!
 
 Actual name pending
 
-#Messenger-clone Proposal
-
 + [MVP list](mvp-list)
 + [Schema](schema)
 + [Routes](routes)
