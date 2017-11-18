@@ -24,7 +24,7 @@
   * New conversation
   * Subscribed Conversations
 
-##Conversation Header
+## Conversation Header
 * List of users in convo
 
 ## Messages
