@@ -30,11 +30,12 @@ Messenger-clone is a clone of Facebook's Messenger application. It allows users 
 * Adequate and appropriate seeds to demonstrate the feature
 
 ### 7. Image Uploading
-* Users can search for and start a conversation with multiple users at once
-* Users can add new users to an existing conversation
-* Users can access group conversations they are subscribed to
+* Users can upload and paste images into a conversation
+* Users can upload profile pictures
 * Adequate styling
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
 
 ### 8. Bonus: Conversation searching
+* Users can search within a conversation
+* Users can search for a conversation
