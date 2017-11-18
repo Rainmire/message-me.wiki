@@ -1,6 +1,6 @@
 # Component Hierarchy
 
-##General
+## General
 * App
   * MainPage (all other Components are rendered inside here)
   * Footer
