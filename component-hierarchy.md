@@ -9,12 +9,12 @@
 * SessionFormContainer
   * LoginContainer
     * Login Form
-      * Username input
+      * Email input
       * Password input
     * Signup link
   * SignupContainer
     * Signup Form
-      * Username input
+      * DisplayName input
       * Email input
       * Password input
     * Login link
