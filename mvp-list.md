@@ -7,3 +7,34 @@ Messenger-clone is a clone of Facebook's Messenger application. It allows users 
 ### 2. A production README
 
 ### 3. Hosting on Heroku
+
+### 4. Live Chat
+* Real time message exchange using websockets
+* Adequate styling
+* Smooth, bug-free navigation
+* Adequate and appropriate seeds to demonstrate the feature
+
+### 5. Direct Messages
+* Users can search for and start a conversation with another user
+* Users can access direct conversations they are subscribed to
+* Adequate styling
+* Smooth, bug-free navigation
+* Adequate and appropriate seeds to demonstrate the feature
+
+### 6. Group Conversations
+* Users can search for and start a conversation with multiple users at once
+* Users can add new users to an existing conversation
+* Users can access group conversations they are subscribed to
+* Adequate styling
+* Smooth, bug-free navigation
+* Adequate and appropriate seeds to demonstrate the feature
+
+### 7. Image Uploading
+* Users can search for and start a conversation with multiple users at once
+* Users can add new users to an existing conversation
+* Users can access group conversations they are subscribed to
+* Adequate styling
+* Smooth, bug-free navigation
+* Adequate and appropriate seeds to demonstrate the feature
+
+### 8. Bonus: Conversation searching
