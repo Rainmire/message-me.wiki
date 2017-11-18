@@ -1,12 +1,12 @@
 {  
-  entities: {
-    users: {
-      1: {
-        id: 1,
-        display_name: 'Rexxar',
-        profile_img: 'https://example.com/abc.jpg',
-      },
-      2: {
+  entities: {  
+    users: {  
+      1: {  
+        id: 1,  
+        display_name: 'Rexxar',  
+        profile_img: 'https://example.com/abc.jpg',  
+      },  
+      2: {  
         id: 2,
         display_name: 'Mitch',
         email: 'mitch123@gmail.com',
