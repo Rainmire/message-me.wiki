@@ -22,6 +22,7 @@
 ## Navbar
 * NavbarContainer
   * New conversation
+  * Direct Messages
   * Subscribed Conversations
 
 ## Conversation Header
