@@ -28,13 +28,12 @@
         id: 11,
         convo_img: "", //dafaults to profile pic of author of latest message
         members: [...user_ids], //can by single or multiple people
-        messages: [...message_ids]
+        messages: [...message_ids] //loaded for selected conversation
       },
       23: {
         id: 23,
         convo_img: "http://example.com/abc.jpg",
-        members: [...user_ids],
-        messages: [...message_ids]
+        members: [...user_ids]
       }
     },
     messages: {
@@ -55,7 +54,7 @@
     }
   },
   ui: {
-    current_convo_id: 2
+    current_convo_id: 11
   },
   errors: {
     session: []
