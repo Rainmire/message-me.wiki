@@ -43,12 +43,14 @@
         author_id: 1,
         convo_id: 11,
         body: "I will hunt you down"
+        created_at: "HH:MM:SS MM/DD/YYYY"
       },
       102: {
         id: 102,
         author_id: 3,
         group_convo_id: 23,
         body: "Greetings friend"
+        created_at: "HH:MM:SS MM/DD/YYYY"
       }
     }
   },
