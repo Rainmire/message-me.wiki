@@ -22,8 +22,8 @@
 ## Navbar
 * NavbarContainer
   * New conversation
-  * Direct Messages
   * Subscribed Conversations
+    * latest message
 
 ## Conversation Header
 * List of users in convo
