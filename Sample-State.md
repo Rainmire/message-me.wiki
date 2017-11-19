@@ -60,21 +60,24 @@
         group_convo_id: 23,
         body: "Anyone there?"
       }
+    },
+    private_messages: {
+      201: {
+        id: 201,
+        sender_id: 3,
+        recipient_id: 2,
+        body: "Greetings friend"
+      }
     }
   },
   ui: {
-    loading: true/false
+    current_convo: 2
   },
   errors: {
-    login: ["Incorrect username/password combination"],
-    chirpForm: ["Chirp body cannot be blank"],
+    session: []
   },
   session: {
-    currentUser: {
-      id: 57,
-      username: "blue_hawk",
-      img_url: "https://cdn.pixabay.com/photo/2013/12/29/03/47/hawk-234999_960_720.jpg"
-    }
+    currentUserId: 2
   }
 }
 ```
