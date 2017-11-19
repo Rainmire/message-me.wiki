@@ -23,63 +23,43 @@
         profile_img: 'https://example.com/abc.jpg',
       }
     },
-    group_convos: {
+    conversations: {
       11: {
         id: 11,
-        title: "Secret Chat",
-        convo_img: "http://example.com/abc.jpg",
-        members: [...user_ids],
+        convo_img: "", //dafaults to profile pic of author of latest message
+        members: [...user_ids], //can by single or multiple people
         messages: [...message_ids]
       },
       23: {
         id: 23,
-        title: "Cool kids only",
         convo_img: "http://example.com/abc.jpg",
         members: [...user_ids],
         messages: [...message_ids]
       }
     },
-    direct_convos: {
-      1: {
-        id: 1 //id of user that the currentUser is talking to
-        messages: [...message_ids]
-      },
-      3: {
-        id: 3 //id of user that the currentUser is talking to
-        messages: [...message_ids]
-      }
-    },
-    group_messages: {
+    messages: {
       101: {
         id: 101,
         author_id: 1,
-        group_convo_id: 11,
+        convo_id: 11,
         body: "I will hunt you down"
       },
       102: {
         id: 102,
-        author_id: 2,
+        author_id: 3,
         group_convo_id: 23,
-        body: "Anyone there?"
-      }
-    },
-    private_messages: {
-      201: {
-        id: 201,
-        sender_id: 3,
-        recipient_id: 2,
         body: "Greetings friend"
       }
     }
   },
   ui: {
-    current_convo: 2
+    current_convo_id: 2
   },
   errors: {
     session: []
   },
   session: {
-    currentUserId: 2
+    current_user_id: 2
   }
 }
 ```
