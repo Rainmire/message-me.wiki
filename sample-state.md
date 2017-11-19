@@ -26,12 +26,14 @@
     conversations: {
       11: {
         id: 11,
+        title,
         convo_img: "", //dafaults to profile pic of author of latest message
         members: [...user_ids], //can by single or multiple people
         messages: [...message_ids] //loaded for selected conversation
       },
       23: {
         id: 23,
+        title,
         convo_img: "http://example.com/abc.jpg",
         members: [...user_ids]
       }
