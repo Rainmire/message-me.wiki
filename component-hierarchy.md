@@ -23,7 +23,7 @@
 * NavbarContainer
   * New conversation
   * Subscribed Conversations
-    * latest message
+    * SubscribedConversationItem
 
 ## Conversation Header
 * List of users in convo
