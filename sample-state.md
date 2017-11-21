@@ -14,7 +14,6 @@
         displayName: 'Mitch',
         email: 'mitch123@gmail.com',
         profileImg: 'https://example.com/abc.jpg',
-        friends: [...user_ids],
         conversations: [...convo_ids]
       },
       3: {
