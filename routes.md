@@ -34,5 +34,5 @@
 * `/login`
 * `/signup`
 * `/conversations` //redirects to next path with newest convo as id
-* `/conversations/:conversation_id` //redirects again to next path
-* `/conversations/:conversation_id/messages`
+* `/conversations/:conversationId` //redirects again to next path
+* `/conversations/:conversationId/messages`
