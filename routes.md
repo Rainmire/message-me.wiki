@@ -20,11 +20,11 @@
 ### conversations
 
 +`GET /api/conversations` - get all conversations
-//* `GET /api/conversations/:conversation_id` - get conversation details
-//* `GET /api/conversations/:conversation_id/users` - get all users for a conversation
+// * `GET /api/conversations/:conversation_id` - get conversation details
+// * `GET /api/conversations/:conversation_id/users` - get all users for a conversation
 * `POST /api/conversations` - create conversation
 * `PATCH /api/conversations/:conversation_id` - update conversation
-//* `GET /api/conversations/:conversation_id/messages
+// * `GET /api/conversations/:conversation_id/messages
 
 ### messages
 
